@@ -35,4 +35,15 @@ IRC convo
 22:38 -!- timj [timj@p4FC96B86.dip0.t-ipconnect.de] has quit [Quit: Leaving.]
 22:38 -!- timj1 [timj@p4FC96B86.dip0.t-ipconnect.de] has joined #gimp
 22:38 < mitch_> where does dtschump hang out on irc?
+22:41 <@Wilber> Michael Natterer master * bbe667f gimp : libgimp: deprecate GimpAspectPreview's GimpDrawable API
+22:41 <@Wilber> Michael Natterer master * 7f2d5eb gimp : plug-ins: use the new drawable_ID-based GimpAspectPreview API
+22:42 < samrocketman> Thanks mitch_ I'm grepping the source for those now.
+22:42 -!- pragupta [vagrant@hnt.0570.wlan.wharton.upenn.edu] has quit [Ping timeout: 185 seconds]
+22:44 -!- Irssi: Pasting 32 lines to #gimp. Press Ctrl-K if you wish to do this or Ctrl-C to cancel.
+22:46 -!- sfreeman2494 [vagrant@hnt.1909.wlanwireless-pennnet.upenn.edu] has quit [Ping timeout: 184 seconds]
+22:46 < samrocketman> mitch_: I found script_fu_run in script-fu.c.  There's also *_run functions in other libs.  Is that the run() you were 
+                      referring?
+22:47 -!- pragupta [vagrant@hnt.0570.wlan.wharton.upenn.edu] has joined #gimp
+22:47 < mitch_> yes script_fu_run() in script-fu.c
+
 ```
