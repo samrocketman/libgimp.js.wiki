@@ -2,6 +2,5 @@ Welcome to the libgimp.js wiki! This is where we will put the notes for the deve
 
 # Resources
 * GIMP development environment (https://github.com/samrocketman/vagrant-gimp)
-* Project objectives (https://github.com/samrocketman/vagrant-gimp/blob/master/objectives.md)
-* 
+* Project objectives (https://github.com/samrocketman/vagrant-gimp/blob/master/objectives.md) 
 
