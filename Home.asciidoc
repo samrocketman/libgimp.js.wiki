@@ -1,1 +1,6 @@
 Welcome to the libgimp.js wiki! This is where we will put the notes for the development of Javascript bindings for plug-in development in GIMP.
+
+# Resources
+* GIMP development environment (https://github.com/samrocketman/vagrant-gimp)
+* Project objectives (https://github.com/samrocketman/vagrant-gimp/blob/master/objectives.md)
+
