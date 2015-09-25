@@ -1,3 +1,7 @@
+# Useful Resources around Plug-In Development
+
+* http://www.gimp.org/docs/plug-in/sect-essentials.html
+
 # Understanding ```script_fu```
 
 ```
