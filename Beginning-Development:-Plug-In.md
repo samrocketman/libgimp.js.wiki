@@ -3,6 +3,8 @@
 * http://www.gimp.org/docs/plug-in/sect-essentials.html - provides information on how to register a plug-in
 * http://developer.gimp.org/writing-a-plug-in/1/ - essentially provides a tutorial on how to write the Hello World plug-in that we had envisioned in C. A potential first step might be to build this plug-in and then translate all of the necessary steps to Javascript.
 * http://www.gimp.org/docs/scheme_plugin/ - provides information on how to **use** script_fu (not documentation of the methods themselves)
+* http://docs.gimp.org/en/gimp-scripting.html#gimp-plugins-install - Installing plug-ins pt. 1
+* http://askubuntu.com/questions/210210/pkg-config-path-environment-variable - Discussing pkg-config
 
 ## To-Do
 
