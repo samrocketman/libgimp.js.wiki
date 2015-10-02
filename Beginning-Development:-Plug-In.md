@@ -42,7 +42,7 @@ script_fu_run
 
 TBD
 
-# Installing Plug-In
+# Installing & Registering Plug-In
 
 _A complicated process :)_
 
