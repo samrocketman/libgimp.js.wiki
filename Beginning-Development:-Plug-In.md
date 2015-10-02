@@ -46,7 +46,7 @@ _A complicated process :)_
 
 * Use the ```sudo find / -name 'gimpui-2.0.pc'``` command to find the location of the gimpui-2.0.pc file.
 * Use the ```export PKG_CONFIG_PATH=/insert/path/here``` command to append the location of the aforementioned directory to the pkg_config file so that the system searches in this folder for the library
-* The command ```gimptool-2.0 --install plugin.c``` should install your plugin.c file to the relevant folder (for me: gimp-git/lib/git/2.0/plug-ins.
+* The command ```gimptool-2.0 --install plugin.c``` should install your plugin.c file to the relevant folder (for me: gimp-git/lib/git/2.0/plug-ins)
 * **TBD: learn how to get plug-ins to register in the database - not currently working. Waiting for response on IRC.**
    + I have tried to include the following headers: "config.h", <libgimp/gimpui.h>, "libgimp/stdplugins-intl.h" and compiling from the /git/gimp folder and it did not work
    + I have tried to move the file into the /git/gimp/plug-ins/common folder and it did not work
