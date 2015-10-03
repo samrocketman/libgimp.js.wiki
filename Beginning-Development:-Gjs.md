@@ -9,3 +9,4 @@
 * Learn how to install GJS:
    + http://www.linuxfromscratch.org/blfs/view/svn/gnome/gjs.html
    + https://github.com/GNOME/gjs/blob/master/README
+   + Currently, the installation ends on the error: gobject-introspection-1.0 is not installed
