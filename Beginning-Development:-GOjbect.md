@@ -8,6 +8,7 @@ This page focuses on GObject and understanding how to build C libraries so that 
 
 * https://wiki.gnome.org/Projects/GObjectIntrospection - Great explanation of what GObject is.
 * https://wiki.gnome.org/JavaScript - Explains the relationship between GOject + Gjs + GNOME.
+* http://helgo.net/simon/introspection-tutorial/index.xhtml - Very useful tutorial explaining how to use GObject with both Javascript and Python.
 
 ## To-Do
 
