@@ -2,6 +2,8 @@
 
 I believe that we misunderstood GObject / Gjs. GObject provides the interface to create bindings from C to any language (including Javascript). In order to make this possible, the C code has to be built on the GObject framework. However, Gjs **is** the bindings for GNOME. Therefore, we are not trying to use Gjs, but rather we are trying to recreate it for GIMP.
 
+This page focuses on GObject and understanding how to build C libraries so that Javascript scripts can call these libraries.
+
 # Community Resources
 
 * https://wiki.gnome.org/Projects/GObjectIntrospection - Great explanation of what GObject is.
