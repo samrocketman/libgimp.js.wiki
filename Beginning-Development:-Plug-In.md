@@ -54,3 +54,4 @@ _A complicated process :)_
    + I have tried to include the following headers: "config.h", <libgimp/gimpui.h>, "libgimp/stdplugins-intl.h" and compiling from the /git/gimp folder and it did not work
    + I have tried to move the file into the /git/gimp/plug-ins/common folder and it did not work
    + I tried including only the <libgimp/gimpui.h> header and it did not work
+   + I tried changing the Menu path to <Images>/Filters/Web and it did not work
