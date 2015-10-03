@@ -16,3 +16,4 @@ This page focuses on GObject and understanding how to build C libraries so that 
    + <s>http://www.linuxfromscratch.org/blfs/view/svn/gnome/gjs.html</s>
    + <s>https://github.com/GNOME/gjs/blob/master/README</s>
    + <s>Currently, the installation ends on the error: gobject-introspection-1.0 is not installed</s>
+* Complete GObject tutorial.
