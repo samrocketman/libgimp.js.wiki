@@ -55,3 +55,6 @@ _A complicated process :)_
    + I have tried to move the file into the /git/gimp/plug-ins/common folder and it did not work
    + I tried including only the <libgimp/gimpui.h> header and it did not work
    + I tried changing the Menu path to <Images>/Filters/Web and it did not work
+* Possible issue: http://registry.gimp.org/node/32360
+   + Plugin registry is currently in "Lockdown" mode
+
