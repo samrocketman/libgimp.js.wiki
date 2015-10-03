@@ -9,6 +9,7 @@
 ## To-Do
 
 * Difference between extension and a plug-in
+* Figure out how to register a plug-in
 
 # Understanding ```script_fu.c```
 
