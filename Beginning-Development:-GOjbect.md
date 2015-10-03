@@ -1,0 +1,15 @@
+# What it is
+
+I believe that we misunderstood GObject / Gjs. GObject provides the interface to create bindings from C to any language (including Javascript). In order to make this possible, the C code has to be built on the GObject framework. However, Gjs **is** the bindings for GNOME. Therefore, we are not trying to use Gjs, but rather we are trying to recreate it for GIMP.
+
+# Community Resources
+
+* https://wiki.gnome.org/Projects/GObjectIntrospection - Great explanation of what GObject is.
+* https://wiki.gnome.org/JavaScript - Explains the relationship between GOject + Gjs + GNOME.
+
+## To-Do
+
+* <s>Learn how to install GJS:</s>
+   + <s>http://www.linuxfromscratch.org/blfs/view/svn/gnome/gjs.html</s>
+   + <s>https://github.com/GNOME/gjs/blob/master/README</s>
+   + <s>Currently, the installation ends on the error: gobject-introspection-1.0 is not installed</s>
