@@ -8,8 +8,7 @@
 
 ## To-Do
 
-* Difference between extension and a plug-in
-* Figure out how to register a plug-in
+* Understand how to create a console box
 
 # Understanding ```script_fu.c```
 
@@ -50,11 +49,9 @@ _A complicated process :)_
 * Use the ```sudo find / -name 'gimpui-2.0.pc'``` command to find the location of the gimpui-2.0.pc file.
 * Use the ```export PKG_CONFIG_PATH=/insert/path/here``` command to append the location of the aforementioned directory to the pkg_config file so that the system searches in this folder for the library
 * The command ```gimptool-2.0 --install plugin.c``` should install your plugin.c file to the relevant folder (for me: gimp-git/lib/git/2.0/plug-ins)
-* **TBD: learn how to get plug-ins to register in the database - not currently working. Waiting for response on IRC.**
-   + I have tried to include the following headers: "config.h", \<libgimp/gimpui.h\>, "libgimp/stdplugins-intl.h" and compiling from the /git/gimp folder and it did not work
-   + I have tried to move the file into the /git/gimp/plug-ins/common folder and it did not work
-   + I tried including only the <libgimp/gimpui.h> header and it did not work
-   + I tried changing the Menu path to <Images>/Filters/Web and it did not work
-* Possible issue: http://registry.gimp.org/node/32360
-   + Plugin registry is currently in "Lockdown" mode
+* Type in the following commands: 
 
+```
+LD_LIBRARY_PATH=${HOME}/gimp-git/lib ./plugin 
+LD_LIBRARY_PATH=${HOME}/gimp-git/lib gimp-2.9
+```
