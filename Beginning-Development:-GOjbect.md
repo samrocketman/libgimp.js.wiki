@@ -17,3 +17,5 @@ This page focuses on GObject and understanding how to build C libraries so that 
    + <s>https://github.com/GNOME/gjs/blob/master/README</s>
    + <s>Currently, the installation ends on the error: gobject-introspection-1.0 is not installed</s>
 * Complete GObject tutorial.
+   + To create introspection, you must include <girepository.h>
+   + Outputs to a .gir file, which is an XML file containing the classes in the namespace and how they're connected to the C code
