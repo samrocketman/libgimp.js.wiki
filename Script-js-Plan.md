@@ -1,8 +1,8 @@
 # Steps
 
-1. Create a text console
-2. Interpret Javascript entered into console
-3. Create GObject bindings for libgimp
+1. Create a text console - Pratyusha
+2. Create GObject bindings for libgimp - Sam
+3. Interpret Javascript entered into console
 
 # Creating a Text Console
 
