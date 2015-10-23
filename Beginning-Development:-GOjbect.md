@@ -19,3 +19,16 @@ This page focuses on GObject and understanding how to build C libraries so that 
 * Complete GObject tutorial.
    + To create introspection, you must include <girepository.h>
    + Outputs to a .gir file, which is an XML file containing the classes in the namespace and how they're connected to the C code
+
+## General Notes
+
+* Boilerplate Header code:
+   + Use G_DECLARE_FINAL_TYPE() to declare a type that will not be subclassed
+   + Use G_DECLARE_DERIVABLE_TYPE() if you want subclasses
+* Boilerplate code:
+   + If it is a final type, its instance structure should be declared as a struct in the C code
+   + Use G_DEFINE_TYPE() macro to implement the get_type() function
+   + Use G_DEFINE_TYPE_WITH_PRIVATE() if the class needs private data (final types do not need private data)
+   + Constructor uses the instance_init method
+   + Use g_param_spec_ to specify parameters for the object
+
