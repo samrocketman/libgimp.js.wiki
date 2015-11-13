@@ -31,4 +31,6 @@ This page focuses on GObject and understanding how to build C libraries so that 
    + Use G_DEFINE_TYPE_WITH_PRIVATE() if the class needs private data (final types do not need private data)
    + Constructor uses the instance_init method
    + Use g_param_spec_ to specify parameters for the object
+* Running GObject demo code:
+   + Had to download and install: NSPR, mozjs, and gjs
 
