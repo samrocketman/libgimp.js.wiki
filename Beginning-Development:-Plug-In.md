@@ -56,7 +56,7 @@ Must be done when **not** using automake
 Must be done when **using** automake
 * Type ```configure``` and ```make && make install``` into the terminal
 
-Must be done after one of the previous two commands:
+Must be done after one of the previous two commands
 ```
 LD_LIBRARY_PATH=${HOME}/gimp-git/lib ./plugin 
 LD_LIBRARY_PATH=${HOME}/gimp-git/lib gimp-2.9
