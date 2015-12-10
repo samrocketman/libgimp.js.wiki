@@ -46,11 +46,17 @@ TBD
 
 _A complicated process :)_
 
+Must be done when opening the Virtual Box
 * Use the ```sudo find / -name 'gimpui-2.0.pc'``` command to find the location of the gimpui-2.0.pc file.
 * Use the ```export PKG_CONFIG_PATH=/insert/path/here``` command to append the location of the aforementioned directory to the pkg_config file so that the system searches in this folder for the library
-* The command ```gimptool-2.0 --install plugin.c``` should install your plugin.c file to the relevant folder (for me: gimp-git/lib/gimp/2.0/plug-ins)
-* Type in the following commands: 
 
+Must be done when **not** using automake
+* The command ```gimptool-2.0 --install plugin.c``` should install your plugin.c file to the relevant folder (for me: gimp-git/lib/gimp/2.0/plug-ins)
+
+Must be done when **using** automake
+* Type ```configure``` and ```make && make install``` into the terminal
+
+Must be done after one of the previous two commands:
 ```
 LD_LIBRARY_PATH=${HOME}/gimp-git/lib ./plugin 
 LD_LIBRARY_PATH=${HOME}/gimp-git/lib gimp-2.9
